@@ -61,11 +61,11 @@
 
 ## ⚡ My GitHub Stats
 
-![thewirzard's GitHub Stats](https://github-readme-stats.tech.philipp-wirz.de/?username=thewirzard&count_private=true&show_icons=true&bg_color=161320&text_color=D9E0EE&icon_color=DDB6F2&title_color=96CDF)
+![thewirzard's GitHub Stats](https://github-readme-stats.tech.philipp-wirz.de/api?username=thewirzard&count_private=true&show_icons=true&bg_color=161320&text_color=D9E0EE&icon_color=DDB6F2&title_color=96CDFB)
 
-![Most Used Languages](https://github-readme-stats.tech.philipp-wirz.de/top-langs/?username=thewirzard&count_private=true&show_icons=true&bg_color=161320&text_color=D9E0EE&icon_color=DDB6F2&title_color=96CDF)
+![Most Used Languages](https://github-readme-stats.tech.philipp-wirz.de/api/top-langs/?username=thewirzard&count_private=true&show_icons=true&bg_color=161320&text_color=D9E0EE&icon_color=DDB6F2&title_color=96CDFB)
 
-_generated with [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)_
+_generated with [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended)_
 
 ## 🐍 My Contribution Graph
 
